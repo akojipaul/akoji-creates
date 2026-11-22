@@ -9,3 +9,5 @@ Views are approximate owner-supplied snapshots dated 22 November 2026. Subscribe
 YouTube titles could not be retrieved, so cards use descriptive portfolio labels. Edit title fields in projects.js to use exact titles. Use type video for long-form or motion for supporting work. Set external: true to open the original YouTube video directly.
 
 JavaScript syntax, six video destinations, gallery grouping, tutorial disclosure, unique IDs and local asset references checked. Browser visual QA and live playback remain unverified. The local revision does not automatically update GitHub.
+
+Latest correction: About copy leads with DaVinci Resolve. All six videos embed on HTTP(S) pages; direct file previews still open YouTube to avoid missing-referrer errors. Live YouTube playback remains unverified.

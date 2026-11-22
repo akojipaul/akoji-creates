@@ -7,7 +7,7 @@ window.portfolioProjects = [
     "id": "L4EamK6noFE",
     "description": "Long-form video editing for TaxTalk with Terhemba. Published on the client’s YouTube channel.",
     "views": "21K",
-    "external": true
+    "external": false
   },
   {
     "type": "video",
@@ -16,7 +16,7 @@ window.portfolioProjects = [
     "id": "x-aSLUV-MEU",
     "description": "Long-form video editing for TaxTalk with Terhemba. Published on the client’s YouTube channel.",
     "views": "3.3K",
-    "external": true
+    "external": false
   },
   {
     "type": "video",
@@ -25,7 +25,7 @@ window.portfolioProjects = [
     "id": "AXlyk1IueX4",
     "description": "Long-form video editing for TaxTalk with Terhemba. Published on the client’s YouTube channel.",
     "views": "2.8K",
-    "external": true
+    "external": false
   },
   {
     "type": "video",
@@ -34,7 +34,7 @@ window.portfolioProjects = [
     "id": "siYrJW7bVK8",
     "description": "Long-form video editing for TaxTalk with Terhemba. Published on the client’s YouTube channel.",
     "views": "2.3K",
-    "external": true
+    "external": false
   },
   {
     "type": "motion",
