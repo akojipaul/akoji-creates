@@ -6,6 +6,8 @@ let lastTrigger;
 function render(filter='all'){
  grid.replaceChildren();
  const motion=document.querySelector('#motion-grid');motion.replaceChildren();
+ const shorts=document.querySelector('#short-grid');shorts.replaceChildren();
+ const more=document.querySelector('#more-grid');more.replaceChildren();
  const shown=projects;
  shown.forEach(p=>{
   const card=document.createElement('article');card.className='project '+p.type+(p.featured?' featured':'');
@@ -15,9 +17,9 @@ function render(filter='all'){
   button.append(img);const icon=document.createElement('span');icon.className='project-icon';icon.textContent=p.id?'▶':'↗';button.append(icon);
   const label=document.createElement('p');label.className='project-label';label.textContent=p.label;
   const title=document.createElement('h3');title.textContent=p.title;
-  button.addEventListener('click',()=>openProject(p,button));card.append(button,label,title);const detail=document.createElement('p');detail.className='project-detail';detail.textContent=p.views?`Approx. ${p.views} views · 22 Nov 2026`:p.description;card.append(detail);(p.type==='motion'?motion:grid).append(card);
+  button.addEventListener('click',()=>openProject(p,button));card.append(button,label,title);const detail=document.createElement('p');detail.className='project-detail';detail.textContent=p.summary||p.description;const role=document.createElement('p');role.className='project-role';role.textContent=p.role||'Video editing';card.append(role,detail);(p.type==='motion'?motion:p.type==='short'?shorts:p.more?more:grid).append(card);
  });
- document.querySelector('#work-count').textContent='Four long-form client edits and two supporting motion graphics projects.';
+ document.querySelector('#work-count').textContent='Six YouTube and podcast edits, five short-form videos, and two motion graphics projects.';
 }
 function openProject(p,trigger){
  // A file:// preview cannot supply the web referrer YouTube requires.
@@ -26,7 +28,7 @@ function openProject(p,trigger){
   window.open(`https://www.youtube.com/watch?v=${p.id}`,'_blank','noopener,noreferrer');
   return;
  }
- lastTrigger=trigger;document.querySelector('#viewer-title').textContent=p.title;document.querySelector('#viewer-description').textContent=p.description;media.replaceChildren();
+ lastTrigger=trigger;document.querySelector('#viewer-title').textContent=p.title;document.querySelector('#viewer-description').textContent=(p.role?p.role+'. ':'')+p.description;media.replaceChildren();
  const link=document.querySelector('#youtube-link');link.hidden=!p.id;
  if(p.id){const frame=document.createElement('iframe');frame.src=`https://www.youtube-nocookie.com/embed/${p.id}?autoplay=1`;frame.title=p.title;frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';frame.allowFullscreen=true;frame.referrerPolicy='strict-origin-when-cross-origin';media.append(frame);link.href=`https://www.youtube.com/watch?v=${p.id}`;}
  else {const image=document.createElement('img');image.src=p.image;image.alt=p.title;media.append(image);}
@@ -40,4 +42,5 @@ const menu=document.querySelector('.menu');const nav=document.querySelector('nav
 menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));nav.classList.toggle('open',open);});
 nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
 document.querySelector('#enquiry').addEventListener('submit',e=>{e.preventDefault();const data=new FormData(e.target);const message=`Hi Akoji, I’m ${String(data.get('name')).trim()}.\nService: ${data.get('service')}\n\n${String(data.get('brief')).trim()}`;window.open('https://wa.me/2348167609597?text='+encodeURIComponent(message),'_blank','noopener,noreferrer');});
+document.querySelectorAll('[data-project-id]').forEach(button=>button.addEventListener('click',()=>{const project=projects.find(p=>p.id===button.dataset.projectId);if(project)openProject(project,button);}));
 document.querySelector('#year').textContent=new Date().getFullYear();render();
