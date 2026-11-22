@@ -1,61 +1,53 @@
-// Edit project entries here. Set external: true to open a video on YouTube.
+// View counts supplied by the portfolio owner, recorded 22 November 2026.
 window.portfolioProjects = [
   {
     "type": "video",
-    "title": "Long-form storytelling",
-    "label": "LONG-FORM / YOUTUBE",
-    "id": "4opl-q_wWI0",
-    "description": "Long-form video editing project. Watch the full video on my YouTube channel.",
-    "featured": true,
+    "title": "Featured edit · TaxTalk with Terhemba",
+    "label": "CLIENT WORK / LONG-FORM YOUTUBE",
+    "id": "L4EamK6noFE",
+    "description": "Long-form video editing for TaxTalk with Terhemba. Published on the client’s YouTube channel.",
+    "views": "21K",
     "external": true
+  },
+  {
+    "type": "video",
+    "title": "TaxTalk with Terhemba · selected edit 2",
+    "label": "CLIENT WORK / LONG-FORM YOUTUBE",
+    "id": "x-aSLUV-MEU",
+    "description": "Long-form video editing for TaxTalk with Terhemba. Published on the client’s YouTube channel.",
+    "views": "3.3K",
+    "external": true
+  },
+  {
+    "type": "video",
+    "title": "TaxTalk with Terhemba · selected edit 3",
+    "label": "CLIENT WORK / LONG-FORM YOUTUBE",
+    "id": "AXlyk1IueX4",
+    "description": "Long-form video editing for TaxTalk with Terhemba. Published on the client’s YouTube channel.",
+    "views": "2.8K",
+    "external": true
+  },
+  {
+    "type": "video",
+    "title": "TaxTalk with Terhemba · selected edit 4",
+    "label": "CLIENT WORK / LONG-FORM YOUTUBE",
+    "id": "siYrJW7bVK8",
+    "description": "Long-form video editing for TaxTalk with Terhemba. Published on the client’s YouTube channel.",
+    "views": "2.3K",
+    "external": true
+  },
+  {
+    "type": "motion",
+    "title": "Wise · motion advert recreation",
+    "label": "PERSONAL STUDY / TUTORIAL RECREATION",
+    "id": "PIHRUMNGJLQ",
+    "description": "A personal motion graphics study recreated by following a YouTube tutorial. Not commissioned by or affiliated with Wise."
   },
   {
     "type": "motion",
     "title": "Ideas in motion",
     "label": "MOTION GRAPHICS / SHORT-FORM",
     "id": "RGqbbrqmDPE",
-    "description": "A motion graphics project by Akoji Creates."
-  },
-  {
-    "type": "video",
-    "title": "The difference is in the edit",
-    "label": "SHORT-FORM / BEFORE & AFTER",
-    "id": "AO_ONtuDP9Y",
-    "description": "Before-and-after editing sample featuring text animation and sound design."
-  },
-  {
-    "type": "video",
-    "title": "A fresh take on laundry",
-    "label": "SHORT-FORM / BRAND PROMOTION",
-    "id": "hmUdhniT1gY",
-    "description": "Promotional video edit for a laundry brand."
-  },
-  {
-    "type": "video",
-    "title": "Making accounting clearer",
-    "label": "SHORT-FORM / EDUCATIONAL",
-    "id": "muUbsqPqCoY",
-    "description": "Educational short-form content for an accounting firm."
-  },
-  {
-    "type": "thumbnail",
-    "title": "Earn in dollars. Tax in naira?",
-    "label": "YOUTUBE / THUMBNAIL DESIGN",
-    "image": "assets/thumbnail-dollars.jpg",
-    "description": "Thumbnail design for educational tax content."
-  },
-  {
-    "type": "thumbnail",
-    "title": "I failed. Then I wrote this.",
-    "label": "YOUTUBE / THUMBNAIL DESIGN",
-    "image": "assets/thumbnail-story.jpg",
-    "description": "Story-led thumbnail featuring an author and his tax handbook."
-  },
-  {
-    "type": "thumbnail",
-    "title": "You live abroad. Still owe tax?",
-    "label": "YOUTUBE / THUMBNAIL DESIGN",
-    "image": "assets/thumbnail-abroad.jpg",
-    "description": "Thumbnail design for a video about Nigerians abroad and tax."
+    "description": "A short-form motion graphics project by Akoji Creates."
   }
 ];
