@@ -1,7 +1,7 @@
-# Publish the eight-project portfolio
+# Publish the introduction update
 
-Upload these extracted files and assets to the existing GitHub repository and commit to main. Your public address stays unchanged.
+Upload the extracted files and assets folder to your existing GitHub repository, then commit to main. The public address stays the same.
 
-The eight videos follow the supplied order. 3 Tax Mistakes is temporarily featured in the hero; the remaining seven appear in the gallery without duplication. Once the introduction video is supplied, it can replace the hero and the first project can return to the gallery. Short-form and motion project galleries are removed. About, contact, course certificates, and channel context remain.
+The hero now plays Or71ynm7tNI with the revised Meet Akoji thumbnail. All eight client projects appear once in the gallery, in your chosen order. Hosted playback is embedded; file:// previews open YouTube. Code checks passed. Live streaming playback and visual browser QA remain unverified.
 
-Newly restored older projects carry Video editing credits only; detailed filming credits remain on projects for which they were supplied. All videos use embedded playback on the live site. Local file previews open YouTube. Order, syntax and section-link checks passed; browser layout and live playback remain unverified.
+Subscriber evidence is unchanged. No total-view growth figure has been added without supporting data. A verified dated view total for edited videos can be added without needing a starting channel count.

@@ -17,7 +17,7 @@ function render(filter='all'){
   const title=document.createElement('h3');title.textContent=p.title;
   button.addEventListener('click',()=>openProject(p,button));card.append(button,label,title);const detail=document.createElement('p');detail.className='project-detail';detail.textContent=p.summary||p.description;const role=document.createElement('p');role.className='project-role';role.textContent=p.role||'Video editing';card.append(role,detail);grid.append(card);
  });
- document.querySelector('#work-count').textContent='Eight selected videos: one featured above and seven projects below.';
+ document.querySelector('#work-count').textContent='Eight selected client videos. My introduction is featured above.';
 }
 function openProject(p,trigger){
  // A file:// preview cannot supply the web referrer YouTube requires.

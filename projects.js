@@ -1,4 +1,4 @@
-// Owner-selected order. First project appears in the hero only until the introduction video is supplied.
+// Eight client projects in the owner-selected order; introduction appears in the hero only.
 window.portfolioProjects = [
   {
     "id": "WmF7pyFCx3s",
@@ -8,7 +8,7 @@ window.portfolioProjects = [
     "type": "video",
     "role": "Filming & post-production",
     "summary": "Pacing · Audio cleanup · Motion & visual finishing",
-    "heroOnly": true
+    "heroOnly": false
   },
   {
     "id": "CtiUShRbItw",
@@ -79,5 +79,12 @@ window.portfolioProjects = [
     "description": "Video editing for TaxTalk with Terhemba. Published on the client’s YouTube channel.",
     "title": "5 Tax Reliefs to Claim as an Individual in Nigeria | Tax Incentives | IRS",
     "heroOnly": false
+  },
+  {
+    "id": "Or71ynm7tNI",
+    "title": "Meet Akoji — Video Editor & Storyteller",
+    "description": "An introduction to Akoji Paul, the editor behind Akoji Creates, and his approach to video storytelling.",
+    "type": "introduction",
+    "heroOnly": true
   }
 ];
