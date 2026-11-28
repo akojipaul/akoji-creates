@@ -1,9 +1,7 @@
-# Publish the recent-work portfolio
+# Publish the eight-project portfolio
 
-Extract this ZIP. Upload its contents, including assets, to the existing akoji-creates GitHub repository and commit to main. The public address remains https://akojipaul.github.io/akoji-creates/.
+Upload these extracted files and assets to the existing GitHub repository and commit to main. Your public address stays unchanged.
 
-This version features six recent YouTube edits, five shorts (newest first, followed by the original four), and two motion projects. The podcast is the featured hero. Three YouTube projects appear first; the remaining three expand on request. All videos use embedded playback on HTTPS, with direct YouTube links available. File previews open YouTube directly.
+The eight videos follow the supplied order. 3 Tax Mistakes is temporarily featured in the hero; the remaining seven appear in the gallery without duplication. Once the introduction video is supplied, it can replace the hero and the first project can return to the gallery. Short-form and motion project galleries are removed. About, contact, course certificates, and channel context remain.
 
-Production credits use the supplied details. All six YouTube videos credit filming and post-production. Individual shorts credit editing only until their filming roles are confirmed. Wise remains labelled a tutorial-based personal recreation. Project cards have no view counts. Historical channel screenshots remain secondary context, dated in the copy. Certificates remain accessible below About.
-
-The new short has a descriptive label because no title was supplied. Project order is based on the supplied formats and credits, not an assessment from watching all videos. Browser visual QA and actual streaming playback remain unverified. Code checks cover all 13 video destinations, project grouping, newest-short ordering, local assets, internal anchors, and unique IDs.
+Newly restored older projects carry Video editing credits only; detailed filming credits remain on projects for which they were supplied. All videos use embedded playback on the live site. Local file previews open YouTube. Order, syntax and section-link checks passed; browser layout and live playback remain unverified.

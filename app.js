@@ -5,10 +5,8 @@ const projects=window.portfolioProjects;
 let lastTrigger;
 function render(filter='all'){
  grid.replaceChildren();
- const motion=document.querySelector('#motion-grid');motion.replaceChildren();
- const shorts=document.querySelector('#short-grid');shorts.replaceChildren();
- const more=document.querySelector('#more-grid');more.replaceChildren();
- const shown=projects;
+
+ const shown=projects.filter(p=>!p.heroOnly);
  shown.forEach(p=>{
   const card=document.createElement('article');card.className='project '+p.type+(p.featured?' featured':'');
   const button=document.createElement('button');button.className='project-image';button.setAttribute('aria-label',(p.external?'Watch on YouTube: ':p.id?'Play ':'View ')+p.title);
@@ -17,9 +15,9 @@ function render(filter='all'){
   button.append(img);const icon=document.createElement('span');icon.className='project-icon';icon.textContent=p.id?'▶':'↗';button.append(icon);
   const label=document.createElement('p');label.className='project-label';label.textContent=p.label;
   const title=document.createElement('h3');title.textContent=p.title;
-  button.addEventListener('click',()=>openProject(p,button));card.append(button,label,title);const detail=document.createElement('p');detail.className='project-detail';detail.textContent=p.summary||p.description;const role=document.createElement('p');role.className='project-role';role.textContent=p.role||'Video editing';card.append(role,detail);(p.type==='motion'?motion:p.type==='short'?shorts:p.more?more:grid).append(card);
+  button.addEventListener('click',()=>openProject(p,button));card.append(button,label,title);const detail=document.createElement('p');detail.className='project-detail';detail.textContent=p.summary||p.description;const role=document.createElement('p');role.className='project-role';role.textContent=p.role||'Video editing';card.append(role,detail);grid.append(card);
  });
- document.querySelector('#work-count').textContent='Six YouTube and podcast edits, five short-form videos, and two motion graphics projects.';
+ document.querySelector('#work-count').textContent='Eight selected videos: one featured above and seven projects below.';
 }
 function openProject(p,trigger){
  // A file:// preview cannot supply the web referrer YouTube requires.
